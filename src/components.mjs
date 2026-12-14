@@ -175,7 +175,7 @@ export const layout = ({ title, description, path, body, active = '', schema = n
 <title>${title}</title>
 <meta name="description" content="${description}">
 ${noindex ? '<meta name="robots" content="noindex, follow">' : `<link rel="canonical" href="${canonical}">`}
-<meta name="theme-color" content="#0B1633">
+<meta name="theme-color" content="#17181C">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Автошкола NAVI">
