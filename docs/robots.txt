@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /dyakuyemo.html
+Allow: /
+
+Sitemap: https://navi.km.ua/sitemap.xml
